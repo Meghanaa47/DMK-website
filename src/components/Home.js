@@ -36,7 +36,7 @@ const Home = () => {
           </div>
 
           <div className="cta-area">
-            <a href="https://drive.google.com/file/d/1Ai1HHWUVsJczPBwKuKKw2ockCg74VZBQ/view?usp=sharing" 
+            <a href="https://drive.google.com/file/d/1zJvG_ndjG2c59AScJq2iP4a5aRQ5SWWc/view?usp=sharing" 
                target="_blank" 
                rel="noreferrer" 
                className="btn-resume">
