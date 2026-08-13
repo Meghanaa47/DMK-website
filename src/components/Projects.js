@@ -2,6 +2,44 @@ import React from "react";
 import "../Styles/Projects.css";
 
 const projects = [
+    {
+  title: "Connectify - Real-Time Group Chat",
+  description:
+    "Real-time communication platform with user authentication, WebSocket messaging, chat history, and cloud database integration.",
+  technologies: [
+    "Java",
+    "Spring Boot",
+    "WebSocket",
+    "STOMP",
+    "SockJS",
+    "JPA",
+    "TiDB Cloud"
+  ],
+  github: "https://github.com/Meghanaa47/Connectify-WebChat-backend",
+  live: "https://meghanaa47.github.io/Connectify-WebChat-frontend/",
+  image:
+    "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=500",
+  type: "Fullstack",
+  },
+  {
+  title: "ShopSphere - Product Management API",
+  description:
+    "RESTful API built with Spring Boot and Spring Data JPA supporting CRUD operations, advanced JPQL queries, filtering, search, aggregation, and bulk updates.",
+  technologies: [
+    "Java",
+    "Spring Boot",
+    "Spring Data JPA",
+    "Hibernate",
+    "MySQL",
+    "JPQL",
+    "Postman"
+  ],
+  github: "https://github.com/Meghanaa47/springboot-product-api-jpql",
+  live: "",
+  image:
+    "https://images.unsplash.com/photo-1556740749-887f6717d7e4?q=80&w=500",
+  type: "Backend",
+},
   {
     title: "Career Guidance Portal",
     description: "Full-stack portal with quizzes and roadmaps for student career paths.",

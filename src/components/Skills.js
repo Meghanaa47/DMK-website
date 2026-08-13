@@ -5,25 +5,46 @@ const skillGroups = [
   {
     category: "Frontend Development",
     icon: "fas fa-desktop",
-    skills: ["HTML5", "CSS3", "JavaScript", "Figma (UI Design)"]
+    skills: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+    ]
   },
   {
     category: "Backend Development",
     icon: "fas fa-server",
-    skills: ["Java (Core)", "JDBC", "Servlets & JSP", "Spring Boot"]
+    skills: [
+      "Java",
+      "JDBC",
+      "Spring Boot",
+      "Spring Data JPA",
+      "REST APIs",
+    ]
+
   },
   {
     category: "Databases",
     icon: "fas fa-database",
-    skills: ["MySQL", "Oracle SQL"]
+    skills: [
+      "MySQL",
+      "Oracle SQL",
+      "PL/SQL",
+      "TiDB Cloud"
+    ]
   },
   {
-    category: "Tools & Deployment",
+    category: "Tools & Platforms",
     icon: "fas fa-toolbox",
-    skills: ["Git & GitHub", "Vercel", "Eclipse IDE"]
+    skills: [
+      "Git & GitHub",
+      "Postman",
+      "Maven",
+      "Eclipse",
+      "VS Code",
+    ]
   }
 ];
-
 const Skills = () => {
   return (
     <section id="skills" className="skills-section">
